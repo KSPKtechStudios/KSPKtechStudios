@@ -1,6 +1,7 @@
 # KSPKtech Studios
 
-Laadukkaita pelejä ja sovelluksia Claudea hyödyntäen.
+FI Laadukkaita pelejä ja sovelluksia Claudea hyödyntäen. 
+EN High-quality games and apps made with Claude.
 
 ## Projektit
 

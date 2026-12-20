@@ -21,6 +21,6 @@
 |  |  |
 |:---:|:---|
 | <img src="https://raw.githubusercontent.com/KSPKtechStudios/MathSmart/main/screenshots/MathSmart.ico" width="72" alt="MathSmart-kuvake"> | **[MathSmart](https://github.com/KSPKtechStudios/MathSmart)**<br>Matematiikan tehtäväseuranta ja opiskelupäiväkirja Excel-tuonnilla ja -viennillä.<br>[Lähdekoodi](https://github.com/KSPKtechStudios/MathSmart) |
-| <img src="./assets/bharat.svg" width="72" alt="BPT-kuvake"> | **[Bharat Tracker](https://github.com/KSPKtechStudios/BharatProjectsTracker)**<br>Seuraa Intian suurhankkeita kartalla, tutki tie-, rata- ja sähköverkkoja ja vertaile hankkeiden kustannuksia.<br>[Lataa selainversio](https://github.com/KSPKtechStudios/BharatProjectsTracker/raw/refs/heads/main/BharatTracker.html) · [Lähdekoodi](https://github.com/KSPKtechStudios/BharatProjectsTracker/tree/feature/bharat-tracker) |
+| <img src="./assets/bharat.svg" width="72" alt="BPT-kuvake"> | **[Bharat Projects Tracker](https://github.com/KSPKtechStudios/BharatProjectsTracker)**<br>Seuraa Intian suurhankkeita kartalla, tutki tie-, rata- ja sähköverkkoja ja vertaile hankkeiden kustannuksia.<br>[Lataa selainversio](https://github.com/KSPKtechStudios/BharatProjectsTracker/raw/refs/heads/main/BharatTracker.html) · [Lähdekoodi](https://github.com/KSPKtechStudios/BharatProjectsTracker/tree/feature/bharat-tracker) |
 
 <p align="center"><sub>© 2026 KSPKtech Studios. Kaikki oikeudet pidätetään. · <a href="mailto:kiitosjoo151@gmail.com">kiitosjoo151@gmail.com</a></sub></p>

@@ -1,4 +1,4 @@
-# KSPKtech Studios
+# KSPKtechStudios
 
 <p align="center">
   <strong>FI</strong> Laadukkaita pelejä ja sovelluksia Claudea hyödyntäen.<br>
